@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PrepMate – Smart Competitive Exam Preparation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header: Logo and Navigation Bar -->
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="brand">
+        <h1>PrepMate</h1>
+        <p>Smart Competitive Exam Preparation Platform</p>
+      </div>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#subjects">Subjects</a></li>
+          <li><a href="#daily-goals">Daily Goals</a></li>
+          <li><a href="#quick-quiz">Quick Quizzes</a></li>
+          <li><a href="#progress">Progress</a></li>
+          <li><a href="pages/aptitude.html">Aptitude</a></li>
+          <li><a href="pages/reasoning.html">Reasoning</a></li>
+          <li><a href="pages/verbal.html">Verbal</a></li>
+          <li><a href="pages/general-awareness.html">General Awareness</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- Welcome Section -->
+    <section id="home" class="hero">
+      <h2>Welcome to PrepMate</h2>
+      <p>
+        Your beginner-friendly platform to prepare for banking exams
+        (SBI PO, IBPS PO), SSC examinations, and aptitude-based recruitment tests.
+        Practise daily, attempt quizzes, review explanations, and track your progress.
+      </p>
+      <div class="hero-actions">
+        <a href="#subjects" class="btn btn-primary">Explore Subjects</a>
+        <a href="#quick-quiz" class="btn btn-secondary">Start a Quick Quiz</a>
+      </div>
+      <div class="subject-switcher">
+        <label for="subject-jump">Quick Jump:</label>
+        <select id="subject-jump" class="subject-select">
+          <option value="">-- Choose a Subject --</option>
+          <option value="pages/aptitude.html">Quantitative Aptitude</option>
+          <option value="pages/reasoning.html">Logical Reasoning</option>
+          <option value="pages/verbal.html">Verbal Ability</option>
+          <option value="pages/general-awareness.html">General Awareness</option>
+        </select>
+        <button type="button" id="go-subject-btn" class="btn btn-primary">Go</button>
+      </div>
+    </section>
+
+    <!-- Subjects Overview -->
+    <section id="subjects" class="section">
+      <h2 class="section-title">Subjects</h2>
+      <p class="section-subtitle">Choose a subject to start practising key exam topics.</p>
+
+      <div class="card-grid">
+        <article class="card">
+          <div>
+            <h3>Quantitative Aptitude</h3>
+            <p>Build strong calculation and problem-solving skills.</p>
+            <ul class="topic-list">
+              <li>Number System &amp; Simplification</li>
+              <li>Percentages, Profit &amp; Loss</li>
+              <li>Ratio &amp; Proportion, Average</li>
+              <li>Simple &amp; Compound Interest</li>
+              <li>Time &amp; Work, Time, Speed &amp; Distance</li>
+              <li>Data Interpretation</li>
+            </ul>
+          </div>
+          <a href="pages/aptitude.html" class="btn btn-blue">Practise Quantitative Aptitude</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Logical Reasoning</h3>
+            <p>Improve analytical thinking and pattern recognition.</p>
+            <ul class="topic-list">
+              <li>Number Series &amp; Alphabet Series</li>
+              <li>Coding &amp; Decoding</li>
+              <li>Blood Relations &amp; Direction Sense</li>
+              <li>Seating Arrangement &amp; Puzzles</li>
+              <li>Syllogisms, Analogy &amp; Classification</li>
+            </ul>
+          </div>
+          <a href="pages/reasoning.html" class="btn btn-blue">Practise Logical Reasoning</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Verbal Ability</h3>
+            <p>Strengthen grammar, vocabulary, and comprehension.</p>
+            <ul class="topic-list">
+              <li>English Grammar &amp; Vocabulary</li>
+              <li>Synonyms &amp; Antonyms</li>
+              <li>Error Detection &amp; Sentence Improvement</li>
+              <li>Reading Comprehension</li>
+              <li>Fill in the Blanks &amp; Para Jumbles</li>
+            </ul>
+          </div>
+          <a href="pages/verbal.html" class="btn btn-blue">Practise Verbal Ability</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>General Awareness</h3>
+            <p>Stay informed with static GK and current affairs.</p>
+            <ul class="topic-list">
+              <li>Indian History, Geography &amp; Polity</li>
+              <li>Indian Economy &amp; General Science</li>
+              <li>Static General Knowledge</li>
+              <li>Current Affairs (with dates)</li>
+            </ul>
+          </div>
+          <a href="pages/general-awareness.html" class="btn btn-blue">Practise General Awareness</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Daily Learning Goals & Interactive Study Planner (Phase 7) -->
+    <section id="daily-goals" class="section">
+      <h2 class="section-title">Daily Learning Goals &amp; Study Planner</h2>
+      <p class="section-subtitle">Set your daily goal, add study tasks, and check them off as you prepare. Saved automatically in Local Storage.</p>
+
+      <div class="panel">
+        <!-- Daily Goal Setter -->
+        <div class="planner-goal-bar">
+          <div class="planner-goal-text">
+            <strong>Today's Goal:</strong>
+            <span id="current-daily-goal">Complete 1 quiz and revise 5 new vocabulary words.</span>
+          </div>
+          <form id="goal-form" class="planner-inline-form">
+            <label for="goal-input" class="sr-only">Update today's goal</label>
+            <input type="text" id="goal-input" class="planner-input" placeholder="Set a new daily goal...">
+            <button type="submit" class="btn btn-outline-blue">Save Goal</button>
+          </form>
+        </div>
+
+        <!-- Add Task Form -->
+        <form id="task-form" class="planner-task-form">
+          <label for="task-input" class="sr-only">Study task</label>
+          <input type="text" id="task-input" class="planner-input" placeholder="Add a study task (e.g., Revise Percentages formulas)" required>
+
+          <label for="task-subject" class="sr-only">Subject</label>
+          <select id="task-subject" class="subject-select">
+            <option value="General">General</option>
+            <option value="Quantitative Aptitude">Quantitative Aptitude</option>
+            <option value="Logical Reasoning">Logical Reasoning</option>
+            <option value="Verbal Ability">Verbal Ability</option>
+            <option value="General Awareness">General Awareness</option>
+          </select>
+
+          <button type="submit" class="btn btn-blue">Add Task</button>
+        </form>
+
+        <!-- Task Completion Progress -->
+        <div class="planner-summary">
+          <span id="planner-count">0 of 0 tasks completed</span>
+          <div class="progress-track">
+            <div class="progress-fill" id="planner-bar"></div>
+          </div>
+        </div>
+
+        <!-- Task List -->
+        <ul class="task-list" id="task-list"></ul>
+      </div>
+    </section>
+
+    <!-- Quick Access to Quizzes -->
+    <section id="quick-quiz" class="section">
+      <h2 class="section-title">Quick Access to Quizzes</h2>
+      <p class="section-subtitle">Test your knowledge with short multiple-choice quizzes. (Quiz engine coming in Phase 4!)</p>
+      <div class="quiz-grid">
+        <a href="pages/aptitude.html" class="quiz-card">Quantitative Aptitude Quiz</a>
+        <a href="pages/reasoning.html" class="quiz-card">Logical Reasoning Quiz</a>
+        <a href="pages/verbal.html" class="quiz-card">Verbal Ability Quiz</a>
+        <a href="pages/general-awareness.html" class="quiz-card">General Awareness Quiz</a>
+      </div>
+    </section>
+
+    <!-- Learning Progress Summary (Powered by Local Storage in Phase 6) -->
+    <section id="progress" class="section">
+      <div class="progress-header-row">
+        <div>
+          <h2 class="section-title">Learning Progress Summary</h2>
+          <p class="section-subtitle">Automatically saved in your browser using Local Storage.</p>
+        </div>
+        <button type="button" id="reset-progress-btn" class="btn btn-outline-blue">Reset Progress</button>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <strong class="stat-number" id="progress-quizzes">0</strong>
+          <span class="stat-label">Total Quizzes Attempted</span>
+        </div>
+        <div class="stat-card">
+          <strong class="stat-number" id="progress-questions">0</strong>
+          <span class="stat-label">Total Questions Answered</span>
+        </div>
+        <div class="stat-card">
+          <strong class="stat-number" id="progress-correct">0</strong>
+          <span class="stat-label">Correct Answers</span>
+        </div>
+        <div class="stat-card">
+          <strong class="stat-number" id="progress-incorrect">0</strong>
+          <span class="stat-label">Incorrect Answers</span>
+        </div>
+      </div>
+
+      <div class="progress-details-grid">
+        <div class="panel">
+          <h3>Subject-wise Performance</h3>
+          <div id="subject-progress-list"></div>
+        </div>
+
+        <div class="panel">
+          <h3>Recent Quiz History</h3>
+          <ul class="history-list" id="history-list"></ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 PrepMate. Built with HTML5, CSS3, and JavaScript for exam preparation.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript file loaded at the end so HTML finishes loading first -->
+  <script src="script.js"></script>
+</body>
+</html>

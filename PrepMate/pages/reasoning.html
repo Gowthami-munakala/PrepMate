@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logical Reasoning – PrepMate</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="brand">
+        <h1>PrepMate</h1>
+        <p>Smart Competitive Exam Preparation Platform</p>
+      </div>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="aptitude.html">Aptitude</a></li>
+          <li><a href="reasoning.html">Reasoning</a></li>
+          <li><a href="verbal.html">Verbal</a></li>
+          <li><a href="general-awareness.html">General Awareness</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p class="breadcrumb"><a href="../index.html">Home</a> / Logical Reasoning</p>
+
+    <section class="page-banner">
+      <h2>Logical Reasoning</h2>
+      <p>Sharpen your analytical thinking and pattern-spotting skills. Interactive reasoning quizzes will be added in Phase 4.</p>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Practice Topics</h2>
+      <p class="section-subtitle">Click a topic button to select it.</p>
+
+      <div class="topic-grid">
+        <button type="button" class="topic-btn" data-topic="Number Series" data-tip="Check differences between terms first, then squares, cubes, or alternating patterns.">Number Series</button>
+        <button type="button" class="topic-btn" data-topic="Alphabet Series" data-tip="Learn letter positions (A = 1 to Z = 26) and opposite pairs for rapid decoding.">Alphabet Series</button>
+        <button type="button" class="topic-btn" data-topic="Coding and Decoding" data-tip="Compare letter shifts between the word and its code one position at a time.">Coding and Decoding</button>
+        <button type="button" class="topic-btn" data-topic="Blood Relations" data-tip="Draw a quick family tree with generation levels to avoid confusion.">Blood Relations</button>
+        <button type="button" class="topic-btn" data-topic="Direction Sense" data-tip="Sketch North-East-South-West arrows and trace each turn step by step.">Direction Sense</button>
+        <button type="button" class="topic-btn" data-topic="Seating Arrangement" data-tip="Fix definite clues first before testing conditional seating positions.">Seating Arrangement</button>
+        <button type="button" class="topic-btn" data-topic="Puzzles" data-tip="Organize information in a neat table so no clue is missed.">Puzzles</button>
+        <button type="button" class="topic-btn" data-topic="Syllogisms" data-tip="Use simple Venn diagrams to check whether a conclusion definitely follows.">Syllogisms</button>
+        <button type="button" class="topic-btn" data-topic="Analogy" data-tip="Identify the exact relationship in the first pair (cause-effect, part-whole, etc.).">Analogy</button>
+        <button type="button" class="topic-btn" data-topic="Classification" data-tip="Look for the property shared by three options to spot the odd one out.">Classification</button>
+      </div>
+
+      <div class="topic-preview" id="topic-preview">
+        <h3 id="selected-topic-title">Select a topic above</h3>
+        <p id="selected-topic-desc">Click any topic card to see a quick beginner study tip, then practise the quiz below.</p>
+        <a href="#quiz-section" class="btn btn-blue">Jump to Quiz</a>
+        <a href="../index.html" class="btn btn-outline-blue">Back to Home</a>
+      </div>
+    </section>
+
+    <!-- Interactive Quiz Section (Phase 4) -->
+    <section class="section" id="quiz-section" data-subject="reasoning">
+      <h2 class="section-title">Logical Reasoning Practice Quiz</h2>
+      <p class="section-subtitle">Choose an option and click Submit Answer to check feedback and explanations.</p>
+
+      <div class="quiz-box" id="quiz-box">
+        <div class="quiz-header">
+          <span class="quiz-progress" id="question-counter">Question 1</span>
+          <span class="quiz-score" id="live-score">Score: 0 / 0</span>
+          <div class="quiz-badges">
+            <span class="badge-topic" id="question-topic">Topic</span>
+            <span class="badge-date hidden" id="question-date"></span>
+          </div>
+        </div>
+
+        <p class="quiz-question" id="question-text">Loading question...</p>
+        <div class="options-list" id="options-container"></div>
+
+        <div class="quiz-feedback hidden" id="quiz-feedback"></div>
+
+        <div class="quiz-actions">
+          <button type="button" class="btn btn-blue" id="submit-answer-btn">Submit Answer</button>
+          <button type="button" class="btn btn-outline-blue hidden" id="next-question-btn">Next Question</button>
+          <button type="button" class="btn btn-outline-blue" id="restart-quiz-btn">Restart Quiz</button>
+        </div>
+      </div>
+
+      <!-- Final Quiz Results (Phase 5) -->
+      <div class="results-box hidden" id="quiz-results">
+        <h3>Quiz Complete!</h3>
+        <p class="results-message" id="results-message"></p>
+
+        <div class="results-grid">
+          <div class="result-stat">
+            <strong id="result-total">0</strong>
+            <span>Total Questions</span>
+          </div>
+          <div class="result-stat">
+            <strong id="result-correct">0</strong>
+            <span>Correct Answers</span>
+          </div>
+          <div class="result-stat">
+            <strong id="result-incorrect">0</strong>
+            <span>Incorrect Answers</span>
+          </div>
+          <div class="result-stat">
+            <strong id="result-percent">0%</strong>
+            <span>Accuracy</span>
+          </div>
+        </div>
+
+        <div class="progress-track">
+          <div class="progress-fill" id="result-bar"></div>
+        </div>
+
+        <div class="results-actions">
+          <button type="button" class="btn btn-blue" id="retake-quiz-btn">Restart Quiz</button>
+          <a href="../index.html" class="btn btn-outline-blue">Back to Home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 PrepMate. Built with HTML5, CSS3, and JavaScript for exam preparation.</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
